@@ -1,6 +1,19 @@
 {
   "clients": [
     {
+      "id": "mxasjbnd-pl1a",
+      "name": "Valerie Fontaine",
+      "phone": "+12015550123",
+      "email": "valerie@touristrise.com",
+      "car": "",
+      "date_from": "",
+      "date_to": "",
+      "status": "new",
+      "comment": "Hi there,\n\nI sent you a message before through your contact form. We would like to include rentcar-centru.com in Tourist, a catalog of places for travelers. It is free. We take no commission. Guests book with you directly.\n\nPlease send \"yes\" to valerie@touristrise.com and I will make your page. Or register yourself at touristrise.com\n\nIf it is not for you, just say so and I will stop.\n\nValerie\nTourist",
+      "createdAt": "2026-12-05T19:13:39.769Z",
+      "updatedAt": "2026-12-05T19:13:39.771Z"
+    },
+    {
       "id": "mwxsdssu-mrtd",
       "name": "Anton Novak",
       "phone": "+12015550123",
