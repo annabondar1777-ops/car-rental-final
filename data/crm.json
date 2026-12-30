@@ -1,6 +1,19 @@
 {
   "clients": [
     {
+      "id": "myapbbfd-3y1r",
+      "name": "Rita Almeida",
+      "phone": "+12015550123",
+      "email": "rita@touristridge.com",
+      "car": "",
+      "date_from": "",
+      "date_to": "",
+      "status": "new",
+      "comment": "Good day,\n\nI wrote to you before through the form on your website. I want to add rentcar-centru.com to Tourist. Tourist is a catalog of travel offers. It is free and there is no commission. Guests come to you directly.\n\nJust reply \"yes\" to rita@touristridge.com and I will do the rest. If you want, you can register yourself here: touristridge.com\n\nIf it is not for you, just say so and I will stop.\n\nKind regards,\nRita\nTourist",
+      "createdAt": "2026-12-30T22:23:09.722Z",
+      "updatedAt": "2026-12-30T22:23:09.725Z"
+    },
+    {
       "id": "mxasjbnd-pl1a",
       "name": "Valerie Fontaine",
       "phone": "+12015550123",
